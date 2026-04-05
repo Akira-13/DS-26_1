@@ -22,7 +22,7 @@ La solución en el método `router(routes: dict[str, str], par_routes: dict[str,
 
 - En caso no se encuentre la transacción en ningún diccionario, se retorna "404 Not Found".
 
-![Salida del primer ejercicio](./img/lab1/1.png)
+![Salida del primer ejercicio](../img/lab1/1.png)
 
 ## 2. Programa de lealtad
 
@@ -48,4 +48,4 @@ La solución en el método `solve(n_socios: int, cliens: dict[int, list[int]])` 
 
 - Finalmente, se imprimen los resultados de ID de socio e ID de cliente.
 
-![Salida del segundo ejercicio](./img/lab1/2.png)
+![Salida del segundo ejercicio](../img/lab1/2.png)
